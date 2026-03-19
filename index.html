@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Practice 2</title>
+</head>
+<body>
+    <h1>Switch Statement</h1>
+
+    <button class="btn btn-info" onclick="teamRank()">Check Team Rank</button>
+
+    <script>
+        function teamRank() {
+            var rank = "1st";
+
+            var message = "";
+
+            switch(true){
+                case (rank === "1st"):
+                    message = "Congratulations! Your team is the champion!";
+                    break;
+                case (rank === "2nd"):
+                    message = "Great job! Your team is the runner-up!";
+                    break;
+                case (rank === "3rd"):
+                    message = "Well done! Your team is in third place!";
+                    break;
+                case (rank === "4th"):
+                    message = "Don't give up! Your team can improve!";
+                    break;
+                    
+            }
+                alert(message);
+        }
+
+        let team = "Green Hornets";
+
+        switch (team) {
+            case "Green Hornets":
+                alert("Go Green Hornets!");
+                break;
+            case "Red Bulldogs":
+                alert("Go Red Bulldogs!");
+                break;
+            case "Blue Bears":
+                alert("Go Blue Bears!");
+                break;
+            case "Yellow Tigers":
+                alert("Go Yellow Tigers!");
+                break;
+            default:
+                alert("Unknown team.");
+        }
+    </script>
+    
+</body>
+</html>
